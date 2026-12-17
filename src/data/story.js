@@ -1,6 +1,6 @@
 import img1 from "../assets/images/img1.jpg";
 import img2 from "../assets/images/img2.jpg";
-import img3 from "../assets/images/img3.jpg";
+import img3 from "../assets/images/file_000000006d0c8211a2477aaba8aa086e.jpg";
 import img4 from "../assets/images/img4.jpg";
 import img5 from "../assets/images/img5.jpg";
 
