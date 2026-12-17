@@ -7,22 +7,22 @@ import img5 from "../assets/images/img5.jpg";
 export const story = [
   {
     image: img1,
-    text: "Hiiii Goluuuu, Just wanted to tell you somethingggg...",
+    text: "Hllo Bbu, Just wanted to tell you that I'm So Sorry😣...",
   },
   {
     image: img2,
-    text: "Do you remember this picture? Our first picture that you took ✨",
+    text: "I'm So Sorry for Behaving like that With You😔",
   },
   {
     image: img3,
-    text: "Our first trip as a hackathon... 🥺",
+    text: "I'm So Sorry for my Rude Behaviour when u are trying to save Us...🥺",
   },
   {
     image: img4,
-    text: "A day full of enjoyymenttt 😌",
+    text: "We both Know i can't live without You,but becuzof Me U get Hurt",
   },
   {
     image: img5,
-    text: "Yeah, sometimes I do things that make you angry, and I am sorry for that. But just like this image, I choose US. So maaf kar de goluu ❤️",
+    text: "Bbu Mujhe kuchh smjh nhi aa rha Main kya krr rha aur Kyunn Mgr m tumhe Rulana nhi chahta kbhiii,I'm So Sorry Bbu ❤️",
   },
 ];
